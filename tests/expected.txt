@@ -1,0 +1,19 @@
+Scanned 23 asset files in 19 groups, and 4 code and json files.
+
+UNUSED (5 groups, 7 files)
+  assets/fonts/Unused-Italic.otf           256.0 KB
+  assets/old-banner.png (@2x, @3x, base)  1000.0 KB
+  assets/sounds/old-jingle.wav             512.0 KB
+  assets/tabs/other.png                      1.0 KB
+  assets/unused.gif                          8.0 KB
+
+MAYBE (6, not counted in the total)
+  assets/avatar.png                          3.0 KB  name "avatar" in App.js:12
+  assets/flags/de.png                        2.0 KB  dynamic require in src/Flag.js:2
+  assets/flags/fr.png                        2.0 KB  dynamic require in src/Flag.js:2
+  assets/fonts/Platform.ttf                  1000 B  name "Platform" in App.js:11
+  assets/tabs/tab-home.png                   1.0 KB  dynamic require in src/Flag.js:6
+  assets/tabs/tab-search.png                 1.0 KB  dynamic require in src/Flag.js:6
+
+USED: 8 groups
+Total unused: 1.74 MB in 7 files (nothing was deleted)
